@@ -4,14 +4,16 @@
 
 ## 分类总览
 
-当前共收录 **28** 条 Prompt：
+当前共收录 **35** 条 Prompt：
 
 | 分类 | 目录 | 数量 | 说明 |
 | --- | --- | ---: | --- |
-| [学习](#学习) | `prompts/learn/` | 4 | 拓展认知边界、结构化学习与深度研究 |
-| [思辨](#思辨) | `prompts/think/` | 8 | 批判性思考、决策推演与多视角分析 |
+| [学习](#学习) | `prompts/learn/` | 6 | 拓展认知边界、交互式辅导、情景模拟与深度研究 |
+| [思辨](#思辨) | `prompts/think/` | 9 | 批判性思考、创意发散、决策推演与多视角分析 |
 | [认识自己](#认识自己) | `prompts/self/` | 3 | 天赋挖掘、人生设计与自我探索 |
 | [Coding](#coding) | `prompts/coding/` | 13 | AI 编程协作、工程质量、调试与性能优化 |
+| [写作与翻译](#写作与翻译) | `prompts/writing/` | 3 | 去 AI 味润色编辑与高质量本地化精翻 |
+| [信息提炼](#信息提炼) | `prompts/research/` | 1 | 播客、长访谈与高密度资料的结构化提炼 |
 
 - **结构化索引**：[prompts.json](prompts.json)（与全部 Markdown 文件保持 1:1 同步，方便脚本、Agent 或工作流直接读取）
 
@@ -27,6 +29,8 @@
 | [双层解释法](prompts/learn/explain-twice.md) | 先用大白话讲一遍，再用专业的话讲一遍 | 精选 | 卡兹克 · [AIHOT](https://aihot.news/prompts/explain-twice) · [原文](https://mp.weixin.qq.com/s/NAdhdFrUq9-BKelqzqpwBQ) |
 | [反向拆解](prompts/learn/reverse-engineer.md) | 看到做得好的东西，拆开看它好在哪 | 精选 | 卡兹克 · [AIHOT](https://aihot.news/prompts/reverse-engineer) · [原文](https://mp.weixin.qq.com/s/NAdhdFrUq9-BKelqzqpwBQ) |
 | [横纵分析法](prompts/learn/deep-research.md) | 半小时弄懂一家公司、一个行业或一项技术 | 精选 | 卡兹克 · [AIHOT](https://aihot.news/prompts/deep-research) · [原文](https://mp.weixin.qq.com/s/NAdhdFrUq9-BKelqzqpwBQ) |
+| [AI 交互式苏格拉底导师（Updated Tutoring Prompt）](prompts/learn/mollick-ai-tutor.md) | 沃顿商学院经典教学提示词：先逐题摸底，再以启发式提问与类比引导学习者自己建构知识，绝不直接代答 | 精选 | Lilach Mollick & Ethan Mollick (Wharton) · [More Useful Things](https://www.moreusefulthings.com/student-exercises) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [交互式情景模拟与角色扮演生成器（Simulation Creator）](prompts/learn/mollick-simulation-creator.md) | 引导你定制谈判、招聘、路演等高难度情景模拟（AI Game Master），6 轮实战后退出角色给出专业复盘反馈 | 精选 | Lilach Mollick & Ethan Mollick (Wharton) · [More Useful Things](https://www.moreusefulthings.com/instructor-prompts) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ### 思辨
 
@@ -40,6 +44,7 @@
 | [用最小实验替代空想](prompts/think/smallest-experiment.md) | 设计一个七天能做完的小试验，看结果再决定 | 精选 | 卡兹克 · [AIHOT](https://aihot.news/prompts/smallest-experiment) · [原文](https://mp.weixin.qq.com/s/NAdhdFrUq9-BKelqzqpwBQ) |
 | [和 AI 辩论](prompts/think/debate.md) | 让它用尽办法证明你是错的，把你的观点补牢 | 精选 | 卡兹克 · [AIHOT](https://aihot.news/prompts/debate) · [原文](https://mp.weixin.qq.com/s/a_-EMSjN0ldsrKCIk6nxuQ) |
 | [预演失败](prompts/think/premortem.md) | 假设项目已经搞砸了，提前写一篇复盘 | 精选 | 卡兹克 · [AIHOT](https://aihot.news/prompts/premortem) · [原文](https://mp.weixin.qq.com/s/a_-EMSjN0ldsrKCIk6nxuQ) |
+| [突破均值思维的创意发散法（Prompting Diverse Ideas）](prompts/think/prompting-diverse-ideas.md) | 沃顿商学院创意方差实验提示词：强制先生成 100 个短标题→逐条审查去重并改写得更大胆差异化→展开描述 | 精选 | Lennart Meincke, Ethan Mollick & Christian Terwiesch (Wharton) · [More Useful Things](https://www.moreusefulthings.com/other-prompts) |
 
 ### 认识自己
 
@@ -67,6 +72,20 @@
 | [动效做到苹果那种丝滑](prompts/coding/apple-smooth-motion.md) | 界面上每一处变化都过一遍，审完直接改 | 精选 | 卡兹克 · [AIHOT](https://aihot.news/prompts/apple-smooth-motion) |
 | [把一切优化 100 倍](prompts/coding/100x.md) | 不满足于快一点点，逼它跳出现有做法重新想 | 精选 | 卡兹克 · [AIHOT](https://aihot.news/prompts/100x) · [原文](https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ) |
 
+### 写作与翻译
+
+| 标题 | 简介 / 关键词 | 类型 | 作者与出处 |
+| --- | --- | --- | --- |
+| [Humanizer-zh（中文去 AI 味写作编辑）](prompts/writing/humanizer-zh.md) | 系统识别并清除中文文章中的空话、模板化句式与 AI 写作痕迹，保留事实与作者声音 | 精选 | 归藏 (op7418) / 基于 blader/humanizer · [GitHub](https://github.com/op7418/Humanizer-zh/blob/main/SKILL.md) · [仓库](https://github.com/op7418/Humanizer-zh) · `MIT` |
+| [Humanizer（英文去 AI 味写作编辑）](prompts/writing/humanizer-en.md) | Rewrite AI-sounding English prose so it reads naturally like the human writer without altering meaning | 精选 | Siqi Chen (blader) · [GitHub](https://github.com/blader/humanizer/blob/main/SKILL.md) · [仓库](https://github.com/blader/humanizer) · `MIT` |
+| [宝玉精翻工作流（分析→初译→审校→修订→润色）](prompts/writing/baoyu-translate.md) | 通过内容分析、术语统一、初译、批判性审校与母语级润色，彻底消除机翻感 | 精选 | 宝玉 (JimLiu / @dotey) · [GitHub](https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-translate) · [仓库](https://github.com/JimLiu/baoyu-skills) · `MIT` |
+
+### 信息提炼
+
+| 标题 | 简介 / 关键词 | 类型 | 作者与出处 |
+| --- | --- | --- | --- |
+| [宝玉播客与长访谈读者视角提炼](prompts/research/baoyu-podcast-summary.md) | 以读者视角客观提炼播客、长访谈与会议记录中的核心洞见，保留说话人归属且不擅自脑补 | 精选 | 宝玉 (JimLiu / @dotey) · [GitHub](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-podcast-summary/SKILL.md) · [仓库](https://github.com/JimLiu/baoyu-skills) · `MIT` |
+
 ---
 
 ## 目录结构与字段规范
@@ -76,22 +95,27 @@ curated-prompts/
 ├── README.md                  # 总索引与使用说明
 ├── prompts.json               # 全量结构化数据（便于程序/Agent 调用）
 └── prompts/
-    ├── learn/                 # 学习类 Prompt
-    ├── think/                 # 思辨类 Prompt
-    ├── self/                  # 认识自己类 Prompt
-    └── coding/                # Coding 类 Prompt
+    ├── learn/                 # 学习与交互式辅导 / 情景模拟
+    ├── think/                 # 思辨、创意发散与决策推演
+    ├── self/                  # 认识自己与人生设计
+    ├── coding/                # AI 编程与工程协作
+    ├── writing/               # 去 AI 味写作润色与本地化精翻
+    └── research/              # 播客、长访谈与高密度信息提炼
 ```
 
 每条提示词均使用统一的 YAML Frontmatter 区分原创与外部精选来源，便于长期扩充：
 
 - `origin`：`original`（个人原创）或 `curated`（精选收录）
 - `author`：作者或整理者署名
+- `license`：原始协议（如 `MIT`、`CC BY 4.0` 等，无开源协议条目明确标注）
 - `source_site` / `source_url`：收录来源站点与页面链接（原创可省略）
-- `article_title` / `article_date` / `article_url`：原始出处文章信息（如有）
+- `article_title` / `article_date` / `article_url`：原始出处文章 / 仓库 / 协议链接（如有）
 - `keywords`：检索关键词列表
 
 ## 出处与版权说明
 
-- 本仓库定位为**个人原创 + 精选公开提示词**的学习归档与检索索引库。
-- 首批收录的 28 条中文提示词整理自 [AIHOT · 卡兹克的 Prompt 合集](https://aihot.news/prompts)，版权与著作权均归原作者（卡兹克及原始出处作者）所有。
-- 所有第三方收录条目均完整保留作者署名、来源页面及原文章链接；本仓库不对第三方内容附加覆盖性开源协议（如 MIT）。如原作者不希望被收录，请提交 Issue 或联系删除。
+- 本仓库定位为**个人原创 + 精选公开提示词**的学习归档与检索索引库，不统一附加覆盖性开源协议；各第三方条目沿用其原始署名与许可协议：
+  - **AIHOT · 卡兹克的 Prompt 合集**（28 条，来源：[aihot.news/prompts](https://aihot.news/prompts)）：版权归原作者卡兹克及原始出处作者所有，仅作学习整理与索引。
+  - **Humanizer-zh / Humanizer / baoyu-skills**（4 条，来源：[op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)、[blader/humanizer](https://github.com/blader/humanizer)、[JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills)）：均基于 **MIT License** 开源，保留原作者署名与仓库链接。
+  - **More Useful Things**（Wharton，Lilach Mollick & Ethan Mollick）：`Updated Tutoring Prompt` 与 `Simulation Creator` 遵循 **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** 协议收录；`Prompting Diverse Ideas` 来自论文实验示例（来源页明确标示非 CC 协议，版权归原作者所有）。
+- 如任意原作者不希望被收录，请提交 Issue 或联系删除。
