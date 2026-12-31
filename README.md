@@ -4,7 +4,7 @@
 
 ## 分类总览
 
-当前共收录 **35** 条 Prompt：
+当前共收录 **36** 条 Prompt：
 
 | 分类 | 目录 | 数量 | 说明 |
 | --- | --- | ---: | --- |
@@ -14,6 +14,7 @@
 | [Coding](#coding) | `prompts/coding/` | 13 | AI 编程协作、工程质量、调试与性能优化 |
 | [写作与翻译](#写作与翻译) | `prompts/writing/` | 3 | 去 AI 味润色编辑与高质量本地化精翻 |
 | [信息提炼](#信息提炼) | `prompts/research/` | 1 | 播客、长访谈与高密度资料的结构化提炼 |
+| [元提示词](#元提示词) | `prompts/meta/` | 1 | 用于生成、重构与优化其他 Prompt 的提示词工程模板 |
 
 - **结构化索引**：[prompts.json](prompts.json)（与全部 Markdown 文件保持 1:1 同步，方便脚本、Agent 或工作流直接读取）
 
@@ -86,6 +87,12 @@
 | --- | --- | --- | --- |
 | [宝玉播客与长访谈读者视角提炼](prompts/research/baoyu-podcast-summary.md) | 以读者视角客观提炼播客、长访谈与会议记录中的核心洞见，保留说话人归属且不擅自脑补 | 精选 | 宝玉 (JimLiu / @dotey) · [GitHub](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-podcast-summary/SKILL.md) · [仓库](https://github.com/JimLiu/baoyu-skills) · `MIT` |
 
+### 元提示词
+
+| 标题 | 简介 / 关键词 | 类型 | 作者与出处 |
+| --- | --- | --- | --- |
+| [Anthropic 官方 Meta-Prompt（提示词生成器与优化器）](prompts/meta/anthropic-metaprompt.md) | 输入一句任务目标与可选变量名，自动套用 XML 结构、长输入前置、先论证后打分等最佳实践生成生产级 Prompt 模板 | 精选 | Anthropic (Claude Cookbooks) · [GitHub](https://github.com/anthropics/claude-cookbooks/blob/main/misc/metaprompt.ipynb) · [仓库](https://github.com/anthropics/claude-cookbooks) · `MIT` |
+
 ---
 
 ## 目录结构与字段规范
@@ -100,7 +107,8 @@ curated-prompts/
     ├── self/                  # 认识自己与人生设计
     ├── coding/                # AI 编程与工程协作
     ├── writing/               # 去 AI 味写作润色与本地化精翻
-    └── research/              # 播客、长访谈与高密度信息提炼
+    ├── research/              # 播客、长访谈与高密度信息提炼
+    └── meta/                  # 元提示词与提示词工程模板
 ```
 
 每条提示词均使用统一的 YAML Frontmatter 区分原创与外部精选来源，便于长期扩充：
@@ -116,6 +124,6 @@ curated-prompts/
 
 - 本仓库定位为**个人原创 + 精选公开提示词**的学习归档与检索索引库，不统一附加覆盖性开源协议；各第三方条目沿用其原始署名与许可协议：
   - **AIHOT · 卡兹克的 Prompt 合集**（28 条，来源：[aihot.news/prompts](https://aihot.news/prompts)）：版权归原作者卡兹克及原始出处作者所有，仅作学习整理与索引。
-  - **Humanizer-zh / Humanizer / baoyu-skills**（4 条，来源：[op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)、[blader/humanizer](https://github.com/blader/humanizer)、[JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills)）：均基于 **MIT License** 开源，保留原作者署名与仓库链接。
+  - **Humanizer-zh / Humanizer / baoyu-skills / Anthropic Claude Cookbooks**（5 条，来源：[op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)、[blader/humanizer](https://github.com/blader/humanizer)、[JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills)、[anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks)）：均基于 **MIT License** 开源，保留原作者署名与仓库链接。
   - **More Useful Things**（Wharton，Lilach Mollick & Ethan Mollick）：`Updated Tutoring Prompt` 与 `Simulation Creator` 遵循 **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** 协议收录；`Prompting Diverse Ideas` 来自论文实验示例（来源页明确标示非 CC 协议，版权归原作者所有）。
 - 如任意原作者不希望被收录，请提交 Issue 或联系删除。
